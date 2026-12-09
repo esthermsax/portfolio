@@ -1,9 +1,8 @@
 ---
 layout: project
-title: Pedestrian Truss Bridge Design 
+title: Truss Bridge Design 
 permalink: /projects/statics/
-# P
-description: Design and evaluation
+description: Design and evaluation for pedestrian bridge with specified requirements.
 technologies:
   - December 2026
 featured: true   # change to true to always show this project on your home page
