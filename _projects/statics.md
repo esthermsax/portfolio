@@ -8,19 +8,35 @@ featured: true   # change to true to always show this project on your home page
 image: /assets/images/radio-machine-cad.jpg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
 ---
-**Project Background**
-
-The Ithaca community is planning to construct a lightweight pedestrian bridge across a narrow gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction. You have been hired to develop a suitable truss design. You are responsible for:
-Proposing a suitable truss configuration. 
-Selecting appropriate material, cross-sectional geometry and dimensions of each member. 
-Verifying that the structure meets the required factor of safety. 
-Minimizing the total weight of the structure while satisfying all design requirements. 
 
 **Executive Summary**
 
 The objective of this project is to design a lightweight pedestrian bridge capable of spanning a 12 m gorge while safely supporting a total vertical pedestrian load of 30 kN. 
-The proposed solution is a symmetrical steel Pratt truss bridge, which is a design where vertical members carry compression and diagonal members slope downward toward the center to carry tension.
+The proposed solution is a symmetrical steel Howe truss bridge.
 This design was developed by establishing the truss geometry, calculating the forces in each member, and selecting appropriate cross sectional dimensions, and the structure was evaluated for yielding, buckling, vertical deflection, and total structural mass. Three design iterations were compared to reduce material usage while maintaining the required structural performance.
+
+**Design Requirements** 
 
 ![Table]({{ '/table.png' | relative_url }})
 
+**Initial Design Thoughts**
+
+Before selecting a final design, two possible configurations were considered.
+
+Warren truss: Uses fewer members and has a relatively simple design. However, its diagonal members alternate between tension and compression, which can make member sizing and buckling considerations more complicated.
+
+![Warren]({{ '/warren.png' | relative_url }})
+
+Howe truss: Unlike a basic Warren truss that relies only on angled diagonals, a Howe truss includes vertical tension posts at every panel point, providing direct attachment points to support the bridge deck and reducing local bending in the chords without needing extra framing. Additionally, while diagonal members in a Warren truss alternate between tension and compression as heavy traffic moves across the span, a Howe truss keeps its diagonals consistently in compression and its verticals in tension under gravity loads, which simplifies joint detailing, reduces fatigue concerns from reversing stresses.
+
+![Howe]({{ '/howe.png' | relative_url }})
+
+**Proposed Howe Design**
+
+![Proposed]({{ '/proposed.png' | relative_url }})
+
+This satisfies the bridge span, truss height, and bridge width requirements in the design specifications.
+
+**Material Selection and FBD**
+
+![Material]({{ '/material.png' | relative_url }})
