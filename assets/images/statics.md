@@ -1,6 +1,8 @@
 ---
 layout: project
 title: Pedestrian Truss Bridge Design 
+permalink: /projects/statics/
+# P
 description: Design and evaluation
 technologies:
   - December 2026
