@@ -1,12 +1,12 @@
 ---
 layout: project
-title: statics 
-description: Truss Design
+title: Pedestrian Truss Bridge Design 
+description: Design and evaluation
 technologies:
-  - n/a
+  - December 2026
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/radio-machine-cad.jpg
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+image: /assets/images/park.jpeg
+imagealt: Howe bridge design
 ---
 
 **Executive Summary**
@@ -48,3 +48,6 @@ Grade 250 structural steel was selected as the bridge material because of its hi
 ![Internal]({{ '/internal.png' | relative_url }})
 ![Fos]({{ '/fos.png' | relative_url }})
 
+**Conclusion**
+
+The proposed Howe truss bridge provides a strong and lightweight design that meets the project requirements. Before construction, corrosion protection should be applied to improve the bridge's durability, and the design should be further verified to ensure that deflection remains within the allowable limit, all connections are adequately designed, and lateral bracing is included for stability. 
