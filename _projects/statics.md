@@ -37,12 +37,14 @@ Howe truss: Unlike a basic Warren truss that relies only on angled diagonals, a 
 
 This satisfies the bridge span, truss height, and bridge width requirements in the design specifications.
 
+Grade 250 structural steel was selected as the bridge material because of its high strength, stiffness, durability, and suitability for structural applications. Steel can withstand significant tensile and compressive forces while maintaining relatively small deformations. Its availability and ease of fabrication also make it a practical choice for the bridge design. A 50 × 50 × 3 mm square hollow structural section was selected for all truss members. Using the same cross-section throughout the structure simplifies fabrication and assembly. The hollow shape provides structural strength while reducing material usage compared with a solid square section. Its symmetrical geometry also provides equal resistance to bending about both principal axes. The section has elastic modulus of 200 GPa, yield strength of 250 MPa, and density of 7850 kg/m².
+  
+
+
 **Analysis**
 
 ![Material]({{ '/material.png' | relative_url }})
 ![Rxns]({{ '/rxns.png' | relative_url }})
-<iframe src="{{ '/material.pdf' | relative_url }}" 
-        width="100%" 
-        height="600px">
-</iframe>
+![Internal]({{ '/internal.png' | relative_url }})
+![Fos]({{ '/fos.png' | relative_url }})
 
