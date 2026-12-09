@@ -7,11 +7,12 @@
 
 
 # Site Settings
-title                    : Your Name
-name                     : Your Name
+title                    : Esther Sax
+name                     : Esther Sax
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
+logo: /assets/images/pfp.jpg
+description              : "Engineering student at Cornell interested in regenerative engineering. Loves to sing and make music, play tennis, and learn about the world."
 
 # Theme and Style
 theme: jekyll-theme-minimal
