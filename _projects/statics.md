@@ -22,5 +22,5 @@ The objective of this project is to design a lightweight pedestrian bridge capab
 The proposed solution is a symmetrical steel Pratt truss bridge, which is a design where vertical members carry compression and diagonal members slope downward toward the center to carry tension.
 This design was developed by establishing the truss geometry, calculating the forces in each member, and selecting appropriate cross sectional dimensions, and the structure was evaluated for yielding, buckling, vertical deflection, and total structural mass. Three design iterations were compared to reduce material usage while maintaining the required structural performance.
 
-![Table](table.png)
+![Table]({{ '/table.png' | relative_url }})
 
