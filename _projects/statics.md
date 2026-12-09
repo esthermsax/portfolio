@@ -37,6 +37,12 @@ Howe truss: Unlike a basic Warren truss that relies only on angled diagonals, a 
 
 This satisfies the bridge span, truss height, and bridge width requirements in the design specifications.
 
-**Material Selection and FBD**
+**Analysis**
 
 ![Material]({{ '/material.png' | relative_url }})
+![Rxns]({{ '/rxns.png' | relative_url }})
+<iframe src="{{ '/material.pdf' | relative_url }}" 
+        width="100%" 
+        height="600px">
+</iframe>
+
